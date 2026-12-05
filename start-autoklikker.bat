@@ -1,6 +1,3 @@
 @echo off
-title Autoklikker
-rem Runs the script without changing PowerShell settings on this computer.
-rem -ExecutionPolicy Bypass only applies to this one run.
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0autoklikker.ps1" %*
-pause
+rem Opens the Autoklikker window. -ExecutionPolicy Bypass only applies to this one run.
+start "" powershell -NoProfile -ExecutionPolicy Bypass -STA -WindowStyle Hidden -File "%~dp0autoklikker.ps1"
